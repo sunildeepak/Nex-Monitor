@@ -526,3 +526,26 @@ export const CLIENT_VALUE: ValueItem[] = [
     icon: 'ShieldCheck',
   },
 ];
+
+export const DATA_SECURITY_PROTOCOLS = {
+  title: 'Data Security Protocols',
+  subtitle: 'Protecting Your Infrastructure & Operational Data',
+  description:
+    'Nex-Monitor follows security-focused operational practices designed to help protect customer infrastructure information, monitoring data, and system access.',
+  highlights: [
+    { title: 'Role-Based Access Control', desc: 'Granular role segmentation ensuring engineers only access monitoring scopes assigned to their function.' },
+    { title: 'Least-Privilege Access', desc: 'Minimal read-only access models for monitoring tools and jump hosts by default.' },
+    { title: 'Secure Communication Channels', desc: 'Encrypted telemetry channels, TLS/SSL endpoints, and encrypted messaging notifications.' },
+    { title: 'Credential & Access Management', desc: 'Centralized enterprise credential governance with strict vaulting policies.' },
+    { title: 'Data Confidentiality Controls', desc: 'Strict non-disclosure compliance and confidentiality safeguards across all operational tiers.' },
+    { title: 'Security Event Monitoring', desc: 'Real-time alert tracking for suspicious login attempts and anomalous telemetry spikes.' },
+    { title: 'Audit Logs & Activity Tracking', desc: 'Comprehensive logging and immutable audit trails for every ticket action and triage event.' },
+    { title: 'Incident Response Procedures', desc: 'Standardized runbooks for immediate containment, triage, and security escalation.' },
+    { title: 'Secure Remote Access', desc: 'MFA-enforced VPN tunnels, bastion jump-boxes, and IP-whitelisted NOC connectivity.' },
+    { title: 'Access Review & Revocation', desc: 'Periodic access audits with automated de-provisioning upon role shifts or project completion.' },
+    { title: 'Data Retention Practices', desc: 'Strict adherence to client-defined data retention, archival, and secure purge windows.' },
+    { title: 'Configuration Security', desc: 'Hardened workstation standards, secure baseline configs, and encrypted storage.' },
+    { title: 'Continuous Security Improvement', desc: 'Ongoing vulnerability audits, SOP refinement, and NOC operational security drills.' },
+  ],
+};
+
